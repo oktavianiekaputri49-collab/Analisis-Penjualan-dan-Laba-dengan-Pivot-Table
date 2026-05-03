@@ -1,0 +1,35 @@
+📊 Analisis Penjualan dan Laba dengan Pivot Table
+Deskripsi
+Proyek ini berfokus pada pengolahan dan analisis data penjualan menggunakan Microsoft Excel dengan memanfaatkan Pivot Table untuk merangkum data menjadi informasi yang lebih terstruktur dan mudah dipahami.
+
+Dataset
+Data terdiri dari:
+Tanggal
+Nama sales
+Produk
+Daerah
+Harga jual
+HPP (Harga Pokok Penjualan)
+Laba
+
+Tools & Teknik yang Digunakan
+Microsoft Excel
+Pivot Table
+Pengelompokan data (grouping)
+Perhitungan agregat (SUM)
+
+Hasil
+Total penjualan, HPP, dan laba berhasil dirangkum
+Data dapat dianalisis berdasarkan produk, sales, dan daerah
+Informasi menjadi lebih ringkas dan mudah dipahami
+
+Tujuan Proyek
+Melatih penggunaan Pivot Table di Excel
+Memahami cara merangkum data dalam jumlah besar
+Menganalisis data berdasarkan berbagai kategori
+
+Insight
+Pivot Table sangat efektif untuk menyederhanakan data kompleks menjadi informasi yang ringkas sehingga mempermudah analisis dan pengambilan keputusan.
+
+Penutup
+Proyek ini merupakan latihan dasar dalam analisis data menggunakan Microsoft Excel sebagai bagian dari pengembangan skill di bidang data.
